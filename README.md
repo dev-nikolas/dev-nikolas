@@ -19,7 +19,7 @@
 
 I work at the intersection of **low-level systems programming** and **local neural inference**. Instead of wrapping external APIs, I prefer tearing models down to the metal—writing custom kernels, quantization pipelines, and deterministic execution loops from scratch.
 
-* **[RELIC-Project](https://github.com/TU_USUARIO/RELIC-project)** — A zero-dependency neural inference and agentic execution engine written in **plain C99**. Built around `mmap` weight streaming, low-bit quantization (`Q4_0`, ternary `TL2`), `AVX2/FMA` kernels, Radix KV caching, speculative decoding, and sandboxed local verification.
+* **[RELIC-Project](https://gitlab.com/relic-group3/RELIC-project)** — A zero-dependency neural inference and agentic execution engine written in **plain C99**. Built around `mmap` weight streaming, low-bit quantization (`Q4_0`, ternary `TL2`), `AVX2/FMA` kernels, Radix KV caching, speculative decoding, and sandboxed local verification.
 * **From-Scratch Deep Learning** — Full rebuilds of modern language models in pure PyTorch to understand every tensor operation before porting it to C.
 
 ---
